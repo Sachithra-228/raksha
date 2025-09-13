@@ -1,0 +1,13 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="#EFF6FF"/>
+<rect x="100" y="200" width="200" height="150" rx="10" fill="#3B82F6"/>
+<rect x="350" y="150" width="200" height="150" rx="10" fill="#3B82F6"/>
+<rect x="600" y="180" width="150" height="150" rx="10" fill="#3B82F6"/>
+<path d="M200 275 L350 225 L550 250 L675 255" stroke="#1D4ED8" stroke-width="4" fill="none" stroke-dasharray="5,5"/>
+<circle cx="200" cy="275" r="6" fill="#1D4ED8"/>
+<circle cx="350" cy="225" r="6" fill="#1D4ED8"/>
+<circle cx="550" cy="250" r="6" fill="#1D4ED8"/>
+<circle cx="675" cy="255" r="6" fill="#1D4ED8"/>
+<text x="400" y="450" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#374151" text-anchor="middle">Tour Package</text>
+<text x="400" y="480" font-family="Arial, sans-serif" font-size="16" fill="#6B7280" text-anchor="middle">800x600</text>
+</svg>

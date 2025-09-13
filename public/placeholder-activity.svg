@@ -1,0 +1,11 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="#F0FDF4"/>
+<path d="M200 400 L300 200 L500 300 L700 150 L800 250" stroke="#22C55E" stroke-width="4" fill="none"/>
+<circle cx="200" cy="400" r="8" fill="#22C55E"/>
+<circle cx="300" cy="200" r="8" fill="#22C55E"/>
+<circle cx="500" cy="300" r="8" fill="#22C55E"/>
+<circle cx="700" cy="150" r="8" fill="#22C55E"/>
+<circle cx="800" cy="250" r="8" fill="#22C55E"/>
+<text x="400" y="350" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#374151" text-anchor="middle">Activity Image</text>
+<text x="400" y="380" font-family="Arial, sans-serif" font-size="16" fill="#6B7280" text-anchor="middle">800x600</text>
+</svg>

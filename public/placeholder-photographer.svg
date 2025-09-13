@@ -1,0 +1,8 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="#FEF3C7"/>
+<circle cx="400" cy="300" r="120" fill="#F59E0B" stroke="#D97706" stroke-width="4"/>
+<circle cx="400" cy="280" r="40" fill="#FBBF24"/>
+<path d="M320 380 Q400 420 480 380" stroke="#D97706" stroke-width="6" fill="none"/>
+<text x="400" y="500" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#374151" text-anchor="middle">Photographer Portfolio</text>
+<text x="400" y="530" font-family="Arial, sans-serif" font-size="16" fill="#6B7280" text-anchor="middle">800x600</text>
+</svg>
